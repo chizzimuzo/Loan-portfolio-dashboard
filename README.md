@@ -3,7 +3,7 @@
 An interactive Power BI dashboard analysing a 30-loan portfolio over 60 days (1 Sep to 30 Oct 2025), built from an Excel analysis.
 
 ## Walkthrough video
-[Watch the walkthrough](PASTE-RELEASE-LINK-HERE)
+[Watch the walkthrough](https://github.com/chizzimuzo/Loan-portfolio-dashboard/releases/download/v1.0/Loan_dashboard_walkthrough.mp4)
 
 ## Key findings
 - Recovery is strong: 76.6% of the 385,180 lent has been recovered, and 13 of 30 loans are fully repaid.
